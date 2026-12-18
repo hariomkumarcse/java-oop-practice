@@ -31,7 +31,7 @@ class Car
 	}
 }
 
-public class ClassAnatomyDemo
+class ClassAnatomyDemo
 {
 	public static void main(String[] args)
 	{
